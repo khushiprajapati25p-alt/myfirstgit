@@ -1,8 +1,6 @@
-class Add{
-    int a=10, b=5;
-}   
   class Main{
     public static void main (String args[]){
+        int a = 10, b = 5;
         System.out.println("sum :" +(a+b));
     }
 }
